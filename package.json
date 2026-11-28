@@ -1,0 +1,41 @@
+{
+  "name": "pi-compact-tool",
+  "version": "0.1.0",
+  "description": "Compact single-line collapsed tool call renderer for Pi. Click a row or press Ctrl+O to expand.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShinnAshian/pi-compact-tool.git"
+  },
+  "homepage": "https://github.com/ShinnAshian/pi-compact-tool#readme",
+  "bugs": {
+    "url": "https://github.com/ShinnAshian/pi-compact-tool/issues"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/compact-tool.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    },
+    "@earendil-works/pi-tui": {
+      "optional": true
+    }
+  }
+}
