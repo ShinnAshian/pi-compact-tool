@@ -1,6 +1,6 @@
 # pi-compact-tool
 
-A lightweight [Pi](https://pi.dev) extension that collapses tool calls into a clean, single-line summary by default — keeping long agent tool chains easy to scroll and read.
+A 244-line, single-file, zero-dependency [Pi](https://pi.dev) extension that collapses tool calls into a clean, single-line summary by default — keeping long agent tool chains easy to scroll and read.
 
 ## Preview
 

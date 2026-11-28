@@ -1,7 +1,7 @@
 {
   "name": "pi-compact-tool",
   "version": "0.1.0",
-  "description": "Compact single-line collapsed tool call renderer for Pi. Click a row or press Ctrl+O to expand.",
+  "description": "244-line, zero-dependency Pi extension that collapses tool calls into a single line. Click a row or press Ctrl+O to expand.",
   "license": "MIT",
   "type": "module",
   "keywords": [
