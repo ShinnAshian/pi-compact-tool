@@ -4,6 +4,8 @@ A lightweight [Pi](https://pi.dev) extension that collapses tool calls into a cl
 
 ## Preview
 
+![Collapsed tool calls in Pi with thinking blocks hidden](assets/preview.png)
+
 Collapsed (default):
 
 ```text
